@@ -1,0 +1,70 @@
+.aside {
+    width: 220px;
+    height: 100vh;
+    background: #12111A;
+    display: flex;
+    flex-direction: column;
+    padding: 24px 10px 0;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 600;
+    color: #F0EEFF;
+    letter-spacing: -0.3px;
+    padding: 0 10px 28px;
+    margin: 0;
+}
+
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+}
+
+.nav2 {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 12px;
+}
+
+.navEl {
+    display: flex;
+    align-items: center;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: none;
+    background: transparent;
+    color: #8A8899;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: left;
+    width: 100%;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.navEl:hover {
+    background: rgba(123, 92, 245, 0.12);
+    color: #C4B5FD;
+}
+
+.navElActive {
+    composes: navEl;
+    background: rgba(123, 92, 245, 0.22);
+    color: #E2D9FD;
+}
+
+.navElActive:hover {
+    background: rgba(123, 92, 245, 0.28);
+}
+
+.line {
+    display: block;
+    height: 0.5px;
+    background: rgba(255, 255, 255, 0.06);
+    margin: 10px 0;
+}
